@@ -1,5 +1,4 @@
 # Razvijalsko podjetje d.o.o.
-## Podjetje s 25 letno tradicijo
 
 ### Kaj ponujamo?
 Uporabnikom ponujamo prenos več platformskega programa za izvajanje najrazličnejših opravil. 
